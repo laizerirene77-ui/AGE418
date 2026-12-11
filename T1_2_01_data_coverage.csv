@@ -1,0 +1,6 @@
+dataset,gee_id,first_date,last_date,n_images,note,run_date
+Sentinel-1 GRD IW VV+VH,COPERNICUS/S1_GRD,2016-06-29,2026-12-01,2411,all orbit passes,2026-12-03
+Sentinel-2 Level-2A,COPERNICUS/S2_SR_HARMONIZED,2016-02-04,2026-12-01,9586,surface reflectance,2026-12-03
+Sentinel-2 Level-1C,COPERNICUS/S2_HARMONIZED,2016-01-05,2026-12-01,11968,top-of-atmosphere,2026-12-03
+CHIRPS v3 daily,UCSB-CHC/CHIRPS/V3/DAILY_RNL,2015-10-01,2026-10-31,4049,"rainfall, mm/day",2026-12-03
+ERA5-Land daily,ECMWF/ERA5_LAND/DAILY_AGGR,2015-10-01,2026-11-24,4073,"2 m temperature, converted to deg C",2026-12-03
